@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Student Portfolio</title>
+  <meta
+    name="description"
+    content="Personal academic and project portfolio of Alex Rivera, Computer Science undergraduate student."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Alex Rivera Home">
+        <span class="brand-mark">AR</span>
+        <span class="brand-text">Alex Rivera</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="resume.html" class="nav-pill">Resume</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <button
+          id="menu-toggle"
+          class="icon-btn mobile-only"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile navigation" hidden>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a href="resume.html">View Printable Resume</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            B.S. Computer Science • Class of 2027 • Open to Summer Internships
+          </div>
+          <h1 class="hero-title">
+            Building thoughtful software &amp; exploring
+            <span class="serif-accent">human-centered AI.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Hi, I’m <strong>Alex Rivera</strong> — an undergraduate Computer Science student at
+            State University. I love turning classroom theory into clean, accessible web apps,
+            developer tools, and data-driven research projects.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="resume.html" class="btn btn-secondary">View Resume</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Student summary card">
+          <div class="avatar-ring" aria-hidden="true">
+            <span class="avatar-initials">AR</span>
+          </div>
+          <div class="hero-card-meta">
+            <h2>Alex Rivera</h2>
+            <p class="muted">Junior • Computer Science &amp; Math Minor</p>
+          </div>
+          <dl class="quick-facts">
+            <div>
+              <dt>University</dt>
+              <dd>State University</dd>
+            </div>
+            <div>
+              <dt>GPA</dt>
+              <dd>3.86 / 4.00</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Austin, TX</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Full-Stack &amp; ML</dd>
+            </div>
+          </dl>
+          <div class="social-row">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <button id="copy-email-hero" type="button" class="link-btn">Copy Email</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">About Me</p>
+          <h2>Curious learner, builder, and peer mentor</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I started coding in high school by automating study schedules and fell in love with
+              how software can simplify everyday academic life. Now in my third year, I split my
+              time between coursework, undergraduate research in applied machine learning, and
+              mentoring first-year students as a Teaching Assistant.
+            </p>
+            <p>
+              Outside of coding, you can find me organizing campus hackathons, writing concise
+              study guides for algorithms, or brewing pour-over coffee before early morning
+              lectures.
+            </p>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card">
+              <span class="stat-number">3.86</span>
+              <span class="stat-label">Cumulative GPA</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-number">12+</span>
+              <span class="stat-label">Course &amp; Side Projects</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-number">4</span>
+              <span class="stat-label">Semesters as Lab TA</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-number">2x</span>
+              <span class="stat-label">Hackathon Finalist</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Academics</p>
+          <h2>Education &amp; Relevant Coursework</h2>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-header">
+            <div>
+              <h3>State University — College of Engineering</h3>
+              <p class="edu-degree">Bachelor of Science in Computer Science (Minor in Mathematics)</p>
+            </div>
+            <div class="edu-date">Expected May 2027</div>
+          </div>
+
+          <p class="edu-honors">
+            <strong>Honors:</strong> Dean’s List (Fall 2024 – Present), Engineering Merit Scholar
+          </p>
+
+          <div class="coursework-block">
+            <h4>Selected Coursework</h4>
+            <ul class="tag-list">
+              <li>Data Structures &amp; Algorithms</li>
+              <li>Operating Systems</li>
+              <li>Database Management Systems</li>
+              <li>Machine Learning Foundations</li>
+              <li>Computer Networks</li>
+              <li>Software Engineering</li>
+              <li>Linear Algebra &amp; Probability</li>
+              <li>Human-Computer Interaction</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head projects-head">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Academic &amp; Personal Projects</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="web">Web Apps</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI &amp; Data</button>
+            <button type="button" class="filter-btn" data-filter="systems">Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-top">
+              <span class="project-type">Web App</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>StudySync Planner</h3>
+            <p>
+              A lightweight semester planner that parses syllabus dates into an interactive weekly
+              study schedule with Pomodoro timers and deadline alerts.
+            </p>
+            <ul class="tech-pills">
+              <li>HTML/CSS</li>
+              <li>JavaScript</li>
+              <li>IndexedDB</li>
+            </ul>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn-link project-detail-btn"
+                data-project="studysync"
+              >
+                Read Case Study →
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <div class="project-top">
+              <span class="project-type">AI &amp; Data</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>LectureNote Summarizer</h3>
+            <p>
+              NLP pipeline that extracts key definitions, flashcards, and practice questions from
+              university lecture transcripts for quick exam revision.
+            </p>
+            <ul class="tech-pills">
+              <li>Python</li>
+              <li>PyTorch</li>
+              <li>FastAPI</li>
+            </ul>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn-link project-detail-btn"
+                data-project="lecturenote"
+              >
+                Read Case Study →
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems">
+            <div class="project-top">
+              <span class="project-type">Systems</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>MiniKV Storage Engine</h3>
+            <p>
+              An append-only key-value store implemented in C++ with write-ahead logging, in-memory
+              indexing, and benchmarked crash recovery.
+            </p>
+            <ul class="tech-pills">
+              <li>C++17</li>
+              <li>CMake</li>
+              <li>POSIX I/O</li>
+            </ul>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn-link project-detail-btn"
+                data-project="minikv"
+              >
+                Read Case Study →
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-top">
+              <span class="project-type">Web App</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>CampusClub Finder</h3>
+            <p>
+              Searchable directory helping incoming freshmen discover 90+ student organizations by
+              schedule availability, interests, and meeting location.
+            </p>
+            <ul class="tech-pills">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>JSON API</li>
+            </ul>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn-link project-detail-btn"
+                data-project="campusclub"
+              >
+                Read Case Study →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Involvement Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Experience</p>
+          <h2>Teaching, Internships &amp; Campus Leadership</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Undergraduate Teaching Assistant — Data Structures</h3>
+                <span class="timeline-date">Jan 2025 – Present</span>
+              </div>
+              <p class="timeline-org">State University Department of Computer Science</p>
+              <ul>
+                <li>Lead weekly lab sessions for 35 students covering trees, graphs, and dynamic programming.</li>
+                <li>Host 4 hours of office hours weekly and co-authored automated unit-test grading rubrics.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Software Engineering Intern</h3>
+                <span class="timeline-date">May 2025 – Aug 2025</span>
+              </div>
+              <p class="timeline-org">BrightLeaf EdTech • Remote</p>
+              <ul>
+                <li>Built accessible interactive quiz components used by over 4,000 high school students.</li>
+                <li>Reduced page load time by 28% by auditing bundle assets and optimizing SVG graphics.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Workshop Lead — ACM Student Chapter</h3>
+                <span class="timeline-date">Sep 2024 – Present</span>
+              </div>
+              <p class="timeline-org">Campus Computing Society</p>
+              <ul>
+                <li>Organized beginner-friendly Git, Linux, and web portfolio workshops for 120+ attendees.</li>
+                <li>Coordinated logistics and mentorship tables for the annual 24-hour campus hackathon.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Toolkit</p>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>JavaScript (ES6+)</li>
+              <li>TypeScript</li>
+              <li>C / C++</li>
+              <li>Java</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Web &amp; Frameworks</h3>
+            <ul class="tag-list">
+              <li>HTML5 &amp; CSS3</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>FastAPI</li>
+              <li>Tailwind CSS</li>
+              <li>REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Tools &amp; Foundations</h3>
+            <ul class="tag-list">
+              <li>Git &amp; GitHub</li>
+              <li>Linux / Bash</li>
+              <li>Docker</li>
+              <li>PostgreSQL</li>
+              <li>PyTorch</li>
+              <li>Unit Testing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Let’s connect about internships, research, or projects</h2>
+          <p>
+            I’m always happy to chat about software engineering internships, undergraduate research
+            collaborations, or student community events.
+          </p>
+
+          <div class="contact-methods">
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-group">
+                <a href="mailto:alex.rivera@example.edu">alex.rivera@example.edu</a>
+                <button id="copy-email-contact" type="button" class="chip-btn">Copy</button>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Resume</span>
+              <a href="resume.html">Open printable resume →</a>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-field">
+            <label for="sender-name">Your Name</label>
+            <input
+              id="sender-name"
+              name="name"
+              type="text"
+              placeholder="Jordan Lee"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="sender-email">Email Address</label>
+            <input
+              id="sender-email"
+              name="email"
+              type="email"
+              placeholder="jordan@company.com"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="sender-message">Message</label>
+            <textarea
+              id="sender-message"
+              name="message"
+              rows="4"
+              placeholder="Hi Alex, I'd love to chat about..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> Alex Rivera. Built as a fast, zero-dependency static student website.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div
+    id="project-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">✕</button>
+      <p id="modal-category" class="eyebrow"></p>
+      <h2 id="modal-title"></h2>
+      <p id="modal-summary" class="modal-summary"></p>
+      <div class="modal-section">
+        <h3>Key Highlights</h3>
+        <ul id="modal-highlights"></ul>
+      </div>
+      <div class="modal-section">
+        <h3>Technologies</h3>
+        <ul id="modal-tech" class="tag-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
